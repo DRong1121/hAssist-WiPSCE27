@@ -1,0 +1,58 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: Is het geprint in aflopende volgorde?
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        10
+                        9
+                        8
+                        7
+                        6
+                        5
+                        4
+                        3
+                        2
+                        1
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: ~
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions:
+      while:
+        min_amount: 1
+      for:
+        max_amount: 0
+    hints:
+      - "Gebruik een `while`-lus. In deze lus zal ook een `print` gebruikt moeten worden."
+      - |+
+        Bij een `while`-lus heb je vaak drie zaken nodig: een variabele met een beginwaarde die toegewezen moet worden buiten de lus, een voorwaarde en een lijn code in de lus waarmee de waarde van de variabele verandert wordt. In deze oefening zijn vooral de beginwaarde en de operator waarmee de waarde veranderd wordt van belang.
+        
+      - De beginwaarde van de variabele zal hoog moeten zijn terwijl elke iteratie van de lus de waarde met 1 verlaagt.
+    solution: |+
+      x = 10
+      while x > 0:
+        print(x)
+        x -= 1
+      
+    max_points: ~
+nb_runs: 43953
+nb_events: 265584
+nb_submissions: 14815

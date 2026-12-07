@@ -1,0 +1,81 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: "lengte 5, breedte 2"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De oppervlakte is 10
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      5
+                      2
+              - name: "lengte 1, breedte 6"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De oppervlakte is 6
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      1
+                      6
+              - name: "lengte 7, breedte 3"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De oppervlakte is 21
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      7
+                      3
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints:
+      - "Vergeet niet om de ingelezen strings om te zetten naar getallen met `int()`."
+      - Sla de input van de gebruiker op in een variabele.
+      - De formule voor de opppervlakte van een rechthoek is lengte x breedte. Sla ook dit op in een variabele.
+    solution: |+
+      print('Wat is de lengte?')
+      lengte = int(input())
+      print('Wat is de breedte?')
+      breedte = int(input())
+      oppervlakte = lengte * breedte
+      print('De oppervlakte is', oppervlakte)
+      
+    max_points: ~
+nb_runs: 75839
+nb_events: 219316
+nb_submissions: 28271

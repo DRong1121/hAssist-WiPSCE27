@@ -1,0 +1,124 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: Input is 0
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        even
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "0"
+              - name: Input is 1
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        oneven
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "1"
+              - name: Input is 2
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        even
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "2"
+              - name: Input is 3
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        oneven
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "3"
+              - name: Input is 4
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        even
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "4"
+              - name: Input is 1102
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        even
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "1102"
+              - name: Input is 11003
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        oneven
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "11003"
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints:
+      - |+
+        Gebruik de modulo of restoperator (`%`).
+        
+    solution: |+
+      print('Geef een getal')
+      getal = int(input())
+      if getal % 2 == 0:
+        print('even')
+      else:
+        print('oneven')
+      
+    max_points: ~
+nb_runs: 26847
+nb_events: 49974
+nb_submissions: 15836

@@ -1,0 +1,99 @@
+---
+content:
+  ProgrammingExercise:
+    template: |+
+      # warm = aantal opeenvolgende dagen van 25 graden of meer
+      warm = int(input())
+      # heet = aantal dagen van 30 graden of meer
+      heet = int(input())
+      # Vul aan
+      
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: "warm: 0, heet: 0"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: ""
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      0
+                      0
+              - name: "warm: 5, heet: 3"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        hittegolf
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      5
+                      3
+              - name: "warm: 4, heet: 4"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: ""
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      4
+                      4
+              - name: "warm: 6, heet: 2"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: ""
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      6
+                      2
+              - name: "warm: 7, heet: 1"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: ""
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      7
+                      1
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints: []
+    solution: |+
+      # warm = aantal opeenvolgende dagen van 25 graden of meer
+      warm = int(input())
+      # heet = aantal dagen van 30 graden of meer
+      heet = int(input())
+      # Vul aan
+      if warm >= 5 and heet >= 3:
+          print('hittegolf')
+      
+    max_points: ~
+nb_runs: 8647
+nb_events: 15066
+nb_submissions: 8143

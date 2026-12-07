@@ -1,0 +1,52 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: Is het geprint in aflopende volgorde?
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        1
+                        3
+                        5
+                        7
+                        9
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: ~
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions:
+      while:
+        min_amount: 1
+      for:
+        max_amount: 0
+    hints:
+      - "Gebruik een `while`-lus met daarin een geneste `if`-stelling."
+      - "Gebruik in de voorwaarde de modulo of restoperator `%`."
+      - "Om na te kijken of 2 zaken niet gelijk zijn aan elkaar, kan '!=' gebruikt worden."
+    solution: |+
+      i = 1
+      while i <= 10:
+          if i % 2 != 0:
+              print(i)
+          i += 1
+      
+    max_points: ~
+nb_runs: 42120
+nb_events: 188783
+nb_submissions: 16294

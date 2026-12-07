@@ -1,0 +1,70 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: 15 jaar
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Hoe oud ben je?
+                        Je moet 17 lengtes lopen.
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "15"
+              - name: 16 jaar
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Hoe oud ben je?
+                        Je moet 18 lengtes lopen.
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "16"
+              - name: 42 jaar
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Hoe oud ben je?
+                        Je moet 31 lengtes lopen.
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "42"
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints:
+      - Het gaat om het **volledige** aantal lengtes dat de spelers moeten lopen. Er wordt dus niet gevraagd naar een kommagetal.
+      - "Vergeet niet om de ingelezen strings om te zetten naar een getal met `int()`."
+      - Kijk nog eens na of er geen spaties te veel of leestekens te weinig staan in je oplossing.
+    solution: |+
+      print('Hoe oud ben je?')
+      leeftijd = int(input())
+      lengtes = 10 + leeftijd // 2
+      print('Je moet',lengtes, 'lengtes lopen.')
+      
+    max_points: ~
+nb_runs: 46534
+nb_events: 98171
+nb_submissions: 24221

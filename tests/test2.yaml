@@ -1,0 +1,80 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: "lengte 5, breedte 2"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De omtrek is 14
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      5
+                      2
+              - name: "lengte 1, breedte 6"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De omtrek is 14
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      1
+                      6
+              - name: "lengte 7, breedte 3"
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Wat is de lengte?
+                        Wat is de breedte?
+                        De omtrek is 20
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: |+
+                      7
+                      3
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints:
+      - Pas enkel de formule aan waarmee de waarde van je laatste variabele wordt berekent.
+      - De formule voor de omtrek van een rechthoek is 2 * lengte +  2 * breedte.
+    solution: |+
+      print('Wat is de lengte?')
+      lengte = int(input())
+      print('Wat is de breedte?')
+      breedte = int(input())
+      omtrek = 2 * (lengte + breedte)
+      print('De omtrek is', omtrek)
+      
+    max_points: ~
+nb_runs: 24340
+nb_events: 71488
+nb_submissions: 15951

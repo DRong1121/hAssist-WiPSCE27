@@ -1,0 +1,100 @@
+---
+content:
+  ProgrammingExercise:
+    template: ""
+    preloaded_code: []
+    execution_type: Educational
+    files: []
+    test:
+      Groups:
+        groups:
+          - group_name: Enige groep
+            tests:
+              - name: Input is -5
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        negatief
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "-5"
+              - name: Input is -1
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        negatief
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "-1"
+              - name: Input is 0
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        nul
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "0"
+              - name: Input is 1
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        positief
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "1"
+              - name: Input is 5
+                random_seed: ~
+                setup_code: ~
+                data:
+                  InputOutput:
+                    expected:
+                      output: |+
+                        Geef een getal
+                        positief
+                        
+                      alternative_outputs: []
+                      transformations: []
+                    input: "5"
+            files: []
+            conversion:
+              MainFunction:
+                variable_to_return: ~
+    structure_conditions: ~
+    hints:
+      - |+
+        Gebruik `if`, `elif` en `else` om drie gevallen te onderscheiden.
+        
+    solution: |+
+      print('Geef een getal')
+      getal = int(input())
+      if getal > 0:
+        print('positief')
+      elif getal == 0:
+        print('nul')
+      else:
+        print('negatief')
+      
+    max_points: ~
+nb_runs: 13146
+nb_events: 23977
+nb_submissions: 9192
