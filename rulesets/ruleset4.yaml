@@ -1,0 +1,42 @@
+expression_rules:
+  - ruleE11
+  - ruleE30
+  - ruleE8
+  - ruleE3
+  - ruleE28
+  - ruleE21a
+  - ruleE21b
+  - ruleE21c
+  - ruleE21d
+  - ruleE21e
+  - ruleE21f
+  - ruleE21g
+  - ruleE21h
+  - name: ruleE10b
+    args: ["Geef een getal"]
+  - name: ruleE6
+    args: ["Geef een getal", "even", "oneven"]
+  - ruleE10
+  - ruleE18
+  - ruleE2
+  - ruleE10
+  - ruleE31
+  - ruleE29b
+
+statement_rules:
+  - ruleS30
+  - ruleS28
+  - ruleS27
+  - ruleS26
+  - ruleS25
+  - ruleS24
+  - ruleS10
+  - ruleS16
+  - ruleS23
+  - ruleS21
+  - ruleS22
+  - ruleS29
+  - ruleS12
+  - ruleS13
+  - ruleS2
+  - ruleS31

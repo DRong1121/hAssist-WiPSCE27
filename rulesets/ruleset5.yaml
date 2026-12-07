@@ -1,0 +1,58 @@
+expression_rules:
+- ruleE2
+- ruleE3
+- name: ruleE6
+  args:
+  - Geef een getal
+  - positief
+  - nul
+  - negatief
+- ruleE8
+- ruleE9
+- ruleE10
+- name: ruleE10b
+  args: Geef een getal
+- ruleE11
+- ruleE18
+- ruleE23
+- ruleE22b
+- ruleE22
+- ruleE23b
+- ruleE23c
+- ruleE23d
+- ruleE29
+- ruleE29b
+- ruleE30
+- name: ruleE10c
+  args: Geef een getal
+- name: ruleE10d
+  args: Geef een getal
+- ruleE21g
+- ruleE21i
+- ruleE21j
+- ruleE21k
+- ruleE21l
+- ruleE21m
+- ruleE21k
+- ruleE32
+- ruleE33
+- ruleE34
+- ruleE35
+- ruleE36
+statement_rules:
+- ruleS2
+- ruleS5
+- ruleS10
+- ruleS12
+- ruleS13
+- ruleS15a
+- ruleS19
+- ruleS20
+- ruleS21
+- ruleS22
+- ruleS23
+- ruleS24
+- ruleS25
+- ruleS32
+- ruleS33
+- ruleS34

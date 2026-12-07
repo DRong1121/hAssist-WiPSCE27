@@ -1,0 +1,77 @@
+expression_rules:
+  - ruleE6c
+  - ruleE13e
+  - ruleE13f
+  - ruleE18
+  - ruleE2
+  - ruleE6e
+  - ruleE6d
+  - ruleE6g
+  - ruleE11
+  - ruleE10
+  - ruleE3
+  - name: ruleE10b
+    args: ["Wat is de lengte?", "Wat is de breedte?"]
+  - name: ruleE6b
+    args: "De omtrek is"
+  - name: ruleE6
+    args: ["De omtrek is", "Wat is de lengte?", "Wat is de breedte?"]
+  - ruleE7
+  - ruleE8
+  - ruleE9
+  - ruleE14
+  - ruleE15
+  - ruleE16
+  - ruleE17
+  - ruleE19
+  - ruleE20a
+  - ruleE20b
+  - ruleE21
+  - ruleE21a
+  - ruleE21b
+  - ruleE21c
+  - ruleE21d
+  - ruleE21e
+  - ruleE21f
+  - ruleE21g
+  - ruleE21h
+  - ruleE22
+  - ruleE22b
+  - ruleE23
+  - ruleE23b
+  - ruleE23c
+  - ruleE23d
+  - ruleE23e
+  - ruleE24
+  - ruleE25
+  - ruleE26
+  - ruleE27
+  - ruleE27b
+
+statement_rules:
+  - ruleS11b
+  - ruleS10
+  - ruleS10b
+  - ruleS2
+  - name: ruleS4a
+    args: "De omtrek is"
+  - name: ruleS4b
+    args: "De omtrek is"
+  - ruleS5
+  - ruleS6a
+  - ruleS6b
+  - name: ruleS7a
+    args: "De omtrek is"
+  - name: ruleS7b
+    args: "De omtrek is"
+  - ruleS9
+  - ruleS0
+  - ruleS13
+  - ruleS12
+  - ruleS14
+  - ruleS15a
+  - ruleS15b
+  - ruleS16
+  - ruleS17
+  - ruleS18
+  - ruleS19

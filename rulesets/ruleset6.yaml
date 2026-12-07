@@ -1,0 +1,45 @@
+expression_rules:
+- ruleE40
+- ruleE41
+- ruleE2
+- ruleE3
+- name: ruleE6
+  args: hittegolf
+- ruleE8
+- name: ruleE10d
+  args: hittegolf
+- ruleE11
+- ruleE18
+- ruleE21e
+- ruleE21f
+- ruleE21g
+- ruleE21h
+- ruleE21q
+- ruleE23b
+- ruleE23c
+- ruleE23d
+- ruleE23e
+- ruleE27b
+- ruleE27
+- ruleE30
+- ruleE39
+- ruleE39b
+- ruleE39c
+- ruleE21h
+statement_rules:
+- ruleS62
+- ruleS0
+- ruleS2
+- ruleS3
+- ruleS5
+- ruleS10
+- ruleS12
+- ruleS19
+- ruleS44
+- ruleS45
+- ruleS46
+- ruleS47
+- ruleS48
+- ruleS49
+- ruleS50
+- ruleS51
