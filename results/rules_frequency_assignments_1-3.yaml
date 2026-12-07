@@ -1,0 +1,695 @@
+"tag": |-
+  assignments_1-3
+"total_num_of_assignments": |-
+  3
+"total_num_of_rules": |-
+  62
+"total_rule_num": |-
+  23419
+"total_file_num": |-
+  12158
+"ranking": |-
+  appearance
+"rule_statistics":
+  "NearestString":
+    "appearance": |-
+      13702
+    "appearance_percentage": |-
+      58.51
+    "submission_count": |-
+      8440
+    "submission_percentage": |-
+      69.42
+    "assignment_count": |-
+      3
+  "DivToIntDiv":
+    "appearance": |-
+      2347
+    "appearance_percentage": |-
+      10.02
+    "submission_count": |-
+      2347
+    "submission_percentage": |-
+      19.3
+    "assignment_count": |-
+      1
+  "WrapInputInt":
+    "appearance": |-
+      1131
+    "appearance_percentage": |-
+      4.83
+    "submission_count": |-
+      656
+    "submission_percentage": |-
+      5.4
+    "assignment_count": |-
+      3
+  "ExtendPrefix":
+    "appearance": |-
+      723
+    "appearance_percentage": |-
+      3.09
+    "submission_count": |-
+      723
+    "submission_percentage": |-
+      5.95
+    "assignment_count": |-
+      3
+  "Drop3rdPrintArg":
+    "appearance": |-
+      569
+    "appearance_percentage": |-
+      2.43
+    "submission_count": |-
+      569
+    "submission_percentage": |-
+      4.68
+    "assignment_count": |-
+      3
+  "FixVarName":
+    "appearance": |-
+      532
+    "appearance_percentage": |-
+      2.27
+    "submission_count": |-
+      480
+    "submission_percentage": |-
+      3.95
+    "assignment_count": |-
+      3
+  "AddPrintPrefix":
+    "appearance": |-
+      520
+    "appearance_percentage": |-
+      2.22
+    "submission_count": |-
+      520
+    "submission_percentage": |-
+      4.28
+    "assignment_count": |-
+      2
+  "FixFormulaPerimeter":
+    "appearance": |-
+      517
+    "appearance_percentage": |-
+      2.21
+    "submission_count": |-
+      517
+    "submission_percentage": |-
+      4.25
+    "assignment_count": |-
+      1
+  "FixFormulaDistance1Var":
+    "appearance": |-
+      372
+    "appearance_percentage": |-
+      1.59
+    "submission_count": |-
+      372
+    "submission_percentage": |-
+      3.06
+    "assignment_count": |-
+      1
+  "ExtendSuffix":
+    "appearance": |-
+      301
+    "appearance_percentage": |-
+      1.29
+    "submission_count": |-
+      301
+    "submission_percentage": |-
+      2.48
+    "assignment_count": |-
+      1
+  "AddPrintSuffix":
+    "appearance": |-
+      286
+    "appearance_percentage": |-
+      1.22
+    "submission_count": |-
+      286
+    "submission_percentage": |-
+      2.35
+    "assignment_count": |-
+      1
+  "WrapVarStr":
+    "appearance": |-
+      281
+    "appearance_percentage": |-
+      1.2
+    "submission_count": |-
+      281
+    "submission_percentage": |-
+      2.31
+    "assignment_count": |-
+      3
+  "DropPrintStmt":
+    "appearance": |-
+      201
+    "appearance_percentage": |-
+      0.86
+    "submission_count": |-
+      182
+    "submission_percentage": |-
+      1.5
+    "assignment_count": |-
+      3
+  "DropSuffix":
+    "appearance": |-
+      184
+    "appearance_percentage": |-
+      0.79
+    "submission_count": |-
+      179
+    "submission_percentage": |-
+      1.47
+    "assignment_count": |-
+      2
+  "FixFunctionName":
+    "appearance": |-
+      157
+    "appearance_percentage": |-
+      0.67
+    "submission_count": |-
+      138
+    "submission_percentage": |-
+      1.14
+    "assignment_count": |-
+      3
+  "AddInputPrompt":
+    "appearance": |-
+      154
+    "appearance_percentage": |-
+      0.66
+    "submission_count": |-
+      95
+    "submission_percentage": |-
+      0.78
+    "assignment_count": |-
+      3
+  "FixFormulaArea":
+    "appearance": |-
+      150
+    "appearance_percentage": |-
+      0.64
+    "submission_count": |-
+      150
+    "submission_percentage": |-
+      1.23
+    "assignment_count": |-
+      1
+  "LiteralToInput":
+    "appearance": |-
+      150
+    "appearance_percentage": |-
+      0.64
+    "submission_count": |-
+      88
+    "submission_percentage": |-
+      0.72
+    "assignment_count": |-
+      3
+  "FixPrintDistance":
+    "appearance": |-
+      146
+    "appearance_percentage": |-
+      0.62
+    "submission_count": |-
+      146
+    "submission_percentage": |-
+      1.2
+    "assignment_count": |-
+      1
+  "StrToInt":
+    "appearance": |-
+      144
+    "appearance_percentage": |-
+      0.61
+    "submission_count": |-
+      135
+    "submission_percentage": |-
+      1.11
+    "assignment_count": |-
+      3
+  "AddPrintPrefixMul":
+    "appearance": |-
+      131
+    "appearance_percentage": |-
+      0.56
+    "submission_count": |-
+      131
+    "submission_percentage": |-
+      1.08
+    "assignment_count": |-
+      2
+  "FixPrintPerimeter":
+    "appearance": |-
+      94
+    "appearance_percentage": |-
+      0.4
+    "submission_count": |-
+      94
+    "submission_percentage": |-
+      0.77
+    "assignment_count": |-
+      1
+  "InputCall":
+    "appearance": |-
+      72
+    "appearance_percentage": |-
+      0.31
+    "submission_count": |-
+      52
+    "submission_percentage": |-
+      0.43
+    "assignment_count": |-
+      3
+  "DropInputLiteral":
+    "appearance": |-
+      48
+    "appearance_percentage": |-
+      0.2
+    "submission_count": |-
+      26
+    "submission_percentage": |-
+      0.21
+    "assignment_count": |-
+      3
+  "WrapMulStr":
+    "appearance": |-
+      39
+    "appearance_percentage": |-
+      0.17
+    "submission_count": |-
+      39
+    "submission_percentage": |-
+      0.32
+    "assignment_count": |-
+      2
+  "TupleToPrint":
+    "appearance": |-
+      37
+    "appearance_percentage": |-
+      0.16
+    "submission_count": |-
+      37
+    "submission_percentage": |-
+      0.3
+    "assignment_count": |-
+      3
+  "InputStmtToPrint":
+    "appearance": |-
+      35
+    "appearance_percentage": |-
+      0.15
+    "submission_count": |-
+      25
+    "submission_percentage": |-
+      0.21
+    "assignment_count": |-
+      3
+  "FixStrDistance":
+    "appearance": |-
+      35
+    "appearance_percentage": |-
+      0.15
+    "submission_count": |-
+      35
+    "submission_percentage": |-
+      0.29
+    "assignment_count": |-
+      1
+  "AddPrintPrefixSuffixAdd":
+    "appearance": |-
+      29
+    "appearance_percentage": |-
+      0.12
+    "submission_count": |-
+      29
+    "submission_percentage": |-
+      0.24
+    "assignment_count": |-
+      1
+  "IntLiteralToInput":
+    "appearance": |-
+      26
+    "appearance_percentage": |-
+      0.11
+    "submission_count": |-
+      17
+    "submission_percentage": |-
+      0.14
+    "assignment_count": |-
+      3
+  "InputIntToIntInput":
+    "appearance": |-
+      26
+    "appearance_percentage": |-
+      0.11
+    "submission_count": |-
+      18
+    "submission_percentage": |-
+      0.15
+    "assignment_count": |-
+      2
+  "InputInt0ToIntInput":
+    "appearance": |-
+      25
+    "appearance_percentage": |-
+      0.11
+    "submission_count": |-
+      15
+    "submission_percentage": |-
+      0.12
+    "assignment_count": |-
+      2
+  "StringToVar":
+    "appearance": |-
+      24
+    "appearance_percentage": |-
+      0.1
+    "submission_count": |-
+      15
+    "submission_percentage": |-
+      0.12
+    "assignment_count": |-
+      2
+  "IntToStr":
+    "appearance": |-
+      23
+    "appearance_percentage": |-
+      0.1
+    "submission_count": |-
+      23
+    "submission_percentage": |-
+      0.19
+    "assignment_count": |-
+      3
+  "FoldPrintPrompt":
+    "appearance": |-
+      21
+    "appearance_percentage": |-
+      0.09
+    "submission_count": |-
+      11
+    "submission_percentage": |-
+      0.09
+    "assignment_count": |-
+      3
+  "FixStrPerimeter":
+    "appearance": |-
+      19
+    "appearance_percentage": |-
+      0.08
+    "submission_count": |-
+      19
+    "submission_percentage": |-
+      0.16
+    "assignment_count": |-
+      1
+  "FixFormulaDistance2Var":
+    "appearance": |-
+      18
+    "appearance_percentage": |-
+      0.08
+    "submission_count": |-
+      18
+    "submission_percentage": |-
+      0.15
+    "assignment_count": |-
+      1
+  "RemovePrintAssign":
+    "appearance": |-
+      17
+    "appearance_percentage": |-
+      0.07
+    "submission_count": |-
+      14
+    "submission_percentage": |-
+      0.12
+    "assignment_count": |-
+      3
+  "AnnotationToAssign":
+    "appearance": |-
+      15
+    "appearance_percentage": |-
+      0.06
+    "submission_count": |-
+      12
+    "submission_percentage": |-
+      0.1
+    "assignment_count": |-
+      3
+  "FixPrintArea":
+    "appearance": |-
+      14
+    "appearance_percentage": |-
+      0.06
+    "submission_count": |-
+      14
+    "submission_percentage": |-
+      0.12
+    "assignment_count": |-
+      1
+  "EqStmtToAssignFlip":
+    "appearance": |-
+      12
+    "appearance_percentage": |-
+      0.05
+    "submission_count": |-
+      9
+    "submission_percentage": |-
+      0.07
+    "assignment_count": |-
+      1
+  "MulExprToPrint":
+    "appearance": |-
+      11
+    "appearance_percentage": |-
+      0.05
+    "submission_count": |-
+      11
+    "submission_percentage": |-
+      0.09
+    "assignment_count": |-
+      1
+  "PrintAssignToInt":
+    "appearance": |-
+      11
+    "appearance_percentage": |-
+      0.05
+    "submission_count": |-
+      11
+    "submission_percentage": |-
+      0.09
+    "assignment_count": |-
+      3
+  "FixStrArea":
+    "appearance": |-
+      9
+    "appearance_percentage": |-
+      0.04
+    "submission_count": |-
+      9
+    "submission_percentage": |-
+      0.07
+    "assignment_count": |-
+      1
+  "PrintTupleToCall":
+    "appearance": |-
+      8
+    "appearance_percentage": |-
+      0.03
+    "submission_count": |-
+      8
+    "submission_percentage": |-
+      0.07
+    "assignment_count": |-
+      3
+  "InputInput0ToIntInput":
+    "appearance": |-
+      7
+    "appearance_percentage": |-
+      0.03
+    "submission_count": |-
+      6
+    "submission_percentage": |-
+      0.05
+    "assignment_count": |-
+      1
+  "PrintAssignToInput":
+    "appearance": |-
+      7
+    "appearance_percentage": |-
+      0.03
+    "submission_count": |-
+      4
+    "submission_percentage": |-
+      0.03
+    "assignment_count": |-
+      2
+  "AnnotationToPrint":
+    "appearance": |-
+      6
+    "appearance_percentage": |-
+      0.03
+    "submission_count": |-
+      5
+    "submission_percentage": |-
+      0.04
+    "assignment_count": |-
+      1
+  "InputUndefToAssign":
+    "appearance": |-
+      5
+    "appearance_percentage": |-
+      0.02
+    "submission_count": |-
+      3
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      2
+  "StrPrintToIntInput":
+    "appearance": |-
+      4
+    "appearance_percentage": |-
+      0.02
+    "submission_count": |-
+      2
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      1
+  "InputFunToIntInput":
+    "appearance": |-
+      4
+    "appearance_percentage": |-
+      0.02
+    "submission_count": |-
+      2
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      1
+  "DotToMul":
+    "appearance": |-
+      3
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      3
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      1
+  "PrintToInputInt":
+    "appearance": |-
+      3
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      2
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      2
+  "InputInputToIntInput":
+    "appearance": |-
+      3
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      3
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      2
+  "IntStrToIntInput":
+    "appearance": |-
+      2
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1
+  "MergePrintAdd":
+    "appearance": |-
+      2
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      2
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      1
+  "SplitXVars":
+    "appearance": |-
+      2
+    "appearance_percentage": |-
+      0.01
+    "submission_count": |-
+      2
+    "submission_percentage": |-
+      0.02
+    "assignment_count": |-
+      1
+  "MulStrToAdd":
+    "appearance": |-
+      1
+    "appearance_percentage": |-
+      0.0
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1
+  "FlattenNestedPrint":
+    "appearance": |-
+      1
+    "appearance_percentage": |-
+      0.0
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1
+  "SplitConcatVars":
+    "appearance": |-
+      1
+    "appearance_percentage": |-
+      0.0
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1
+  "DivToMod":
+    "appearance": |-
+      1
+    "appearance_percentage": |-
+      0.0
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1
+  "AddPrintPrefixSuffix":
+    "appearance": |-
+      1
+    "appearance_percentage": |-
+      0.0
+    "submission_count": |-
+      1
+    "submission_percentage": |-
+      0.01
+    "assignment_count": |-
+      1

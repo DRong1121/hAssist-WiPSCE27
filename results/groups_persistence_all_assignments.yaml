@@ -1,0 +1,149 @@
+"tag": |-
+  all_assignments
+"total_num_of_assignments": |-
+  8
+"group_statistics":
+- "group_name": |-
+    Group1a
+  "avg_duration": |-
+    1.32
+  "median_duration": |-
+    1.02
+  "self_fixed_rate": |-
+    0.67
+- "group_name": |-
+    Group1b
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.01
+  "self_fixed_rate": |-
+    0.7
+- "group_name": |-
+    Group1c
+  "avg_duration": |-
+    1.54
+  "median_duration": |-
+    1.17
+  "self_fixed_rate": |-
+    0.65
+- "group_name": |-
+    Group2
+  "avg_duration": |-
+    1.55
+  "median_duration": |-
+    1.18
+  "self_fixed_rate": |-
+    0.65
+- "group_name": |-
+    Group3
+  "avg_duration": |-
+    1.19
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.84
+- "group_name": |-
+    Group4a
+  "avg_duration": |-
+    1.38
+  "median_duration": |-
+    1.24
+  "self_fixed_rate": |-
+    0.87
+- "group_name": |-
+    Group4b
+  "avg_duration": |-
+    1.38
+  "median_duration": |-
+    1.3
+  "self_fixed_rate": |-
+    0.77
+- "group_name": |-
+    Group5
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.04
+  "self_fixed_rate": |-
+    0.82
+- "group_name": |-
+    Group6a
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.83
+- "group_name": |-
+    Group6b
+  "avg_duration": |-
+    1.92
+  "median_duration": |-
+    1.53
+  "self_fixed_rate": |-
+    0.56
+- "group_name": |-
+    Group7a
+  "avg_duration": |-
+    1.27
+  "median_duration": |-
+    1.09
+  "self_fixed_rate": |-
+    0.84
+- "group_name": |-
+    Group7b
+  "avg_duration": |-
+    1.32
+  "median_duration": |-
+    1.07
+  "self_fixed_rate": |-
+    0.78
+- "group_name": |-
+    Group8a
+  "avg_duration": |-
+    1.52
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.81
+- "group_name": |-
+    Group8b
+  "avg_duration": |-
+    1.71
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.93
+- "group_name": |-
+    Group8c
+  "avg_duration": |-
+    1.66
+  "median_duration": |-
+    1.39
+  "self_fixed_rate": |-
+    0.81
+- "group_name": |-
+    Group9a
+  "avg_duration": |-
+    1.27
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.82
+- "group_name": |-
+    Group9b
+  "avg_duration": |-
+    1.29
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "group_name": |-
+    Group9c
+  "avg_duration": |-
+    1.36
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89

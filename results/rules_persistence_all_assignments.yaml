@@ -1,0 +1,1127 @@
+"tag": |-
+  all_assignments
+"total_num_of_assignments": |-
+  8
+"ranking": |-
+  avg_duration
+"rule_statistics":
+- "rule_name": |-
+    TwoIfsToIfElse
+  "avg_duration": |-
+    3.0
+  "median_duration": |-
+    2.5
+  "self_fixed_rate": |-
+    0.5
+- "rule_name": |-
+    DropFirstPrintArgs
+  "avg_duration": |-
+    2.75
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.67
+- "rule_name": |-
+    UndefinedVarToPrint
+  "avg_duration": |-
+    2.5
+  "median_duration": |-
+    2.5
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    HoistElseIfToElif
+  "avg_duration": |-
+    2.5
+  "median_duration": |-
+    2.5
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    ExtendSuffix
+  "avg_duration": |-
+    2.16
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    0.7
+- "rule_name": |-
+    DetachedIfToGuard
+  "avg_duration": |-
+    2.0
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    HeetCondToGeq3
+  "avg_duration": |-
+    2.0
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    WarmCondToGeq5
+  "avg_duration": |-
+    2.0
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    DropElse
+  "avg_duration": |-
+    2.0
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    0.33
+- "rule_name": |-
+    InputStmtToPrint
+  "avg_duration": |-
+    1.97
+  "median_duration": |-
+    2.0
+  "self_fixed_rate": |-
+    0.72
+- "rule_name": |-
+    AnnotationToPrint
+  "avg_duration": |-
+    1.9
+  "median_duration": |-
+    1.9
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    FixStrDistance
+  "avg_duration": |-
+    1.89
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.94
+- "rule_name": |-
+    FixPrintPerimeter
+  "avg_duration": |-
+    1.86
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.7
+- "rule_name": |-
+    MergeIfElifElseDropSecondBody
+  "avg_duration": |-
+    1.84
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.7
+- "rule_name": |-
+    DropSuffix
+  "avg_duration": |-
+    1.83
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    0.43
+- "rule_name": |-
+    NormalizeLeqThreshold
+  "avg_duration": |-
+    1.83
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    ComplexCondToSignCmp
+  "avg_duration": |-
+    1.82
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.87
+- "rule_name": |-
+    FirstCondToWarmHeet
+  "avg_duration": |-
+    1.8
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.78
+- "rule_name": |-
+    ExtendPrefix
+  "avg_duration": |-
+    1.78
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.55
+- "rule_name": |-
+    IntDivToMod
+  "avg_duration": |-
+    1.78
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    LiteralToInput
+  "avg_duration": |-
+    1.72
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.46
+- "rule_name": |-
+    NearestString
+  "avg_duration": |-
+    1.69
+  "median_duration": |-
+    1.17
+  "self_fixed_rate": |-
+    0.56
+- "rule_name": |-
+    WrapVarStr
+  "avg_duration": |-
+    1.68
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.82
+- "rule_name": |-
+    InputInt0AssignToLiteral
+  "avg_duration": |-
+    1.68
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.76
+- "rule_name": |-
+    InputInput0ToIntInput
+  "avg_duration": |-
+    1.67
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    EqStmtToAssignFlip
+  "avg_duration": |-
+    1.67
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.33
+- "rule_name": |-
+    InputIntAssignToLiteral
+  "avg_duration": |-
+    1.67
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.53
+- "rule_name": |-
+    GeqToLeq
+  "avg_duration": |-
+    1.66
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    0.91
+- "rule_name": |-
+    InputIntToIntInput
+  "avg_duration": |-
+    1.64
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    AddOnevenElse
+  "avg_duration": |-
+    1.62
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    InputCall
+  "avg_duration": |-
+    1.59
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.96
+- "rule_name": |-
+    NormalizeWarmGeq5
+  "avg_duration": |-
+    1.58
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    TupleToPrint
+  "avg_duration": |-
+    1.57
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.78
+- "rule_name": |-
+    WhileCondToLeq10
+  "avg_duration": |-
+    1.57
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    InputInt0ToIntInput
+  "avg_duration": |-
+    1.56
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.38
+- "rule_name": |-
+    StringStmtToPrint
+  "avg_duration": |-
+    1.56
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    0.83
+- "rule_name": |-
+    GeqToGt
+  "avg_duration": |-
+    1.56
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.96
+- "rule_name": |-
+    SwapIncrAndIf
+  "avg_duration": |-
+    1.56
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    MergeIfsDropSecondBody
+  "avg_duration": |-
+    1.55
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.94
+- "rule_name": |-
+    GtToLeq
+  "avg_duration": |-
+    1.53
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.91
+- "rule_name": |-
+    FixFormulaPerimeter
+  "avg_duration": |-
+    1.52
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.74
+- "rule_name": |-
+    FixFormulaArea
+  "avg_duration": |-
+    1.51
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.74
+- "rule_name": |-
+    FixStrArea
+  "avg_duration": |-
+    1.5
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    InputInputToIntInput
+  "avg_duration": |-
+    1.5
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    IntLiteralToInput
+  "avg_duration": |-
+    1.5
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    0.82
+- "rule_name": |-
+    FixStrPerimeter
+  "avg_duration": |-
+    1.5
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.92
+- "rule_name": |-
+    HoistIfBodyIfToElif
+  "avg_duration": |-
+    1.5
+  "median_duration": |-
+    1.5
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    ModToEquality
+  "avg_duration": |-
+    1.49
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    DropInputLiteral
+  "avg_duration": |-
+    1.48
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.59
+- "rule_name": |-
+    AddPrintSuffix
+  "avg_duration": |-
+    1.48
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.66
+- "rule_name": |-
+    PrintToOddCond
+  "avg_duration": |-
+    1.48
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    NormalizeHeetGeq3
+  "avg_duration": |-
+    1.47
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.88
+- "rule_name": |-
+    MergeNextIntoElse
+  "avg_duration": |-
+    1.46
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.81
+- "rule_name": |-
+    FixPrintDistance
+  "avg_duration": |-
+    1.45
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.85
+- "rule_name": |-
+    DropInputArg
+  "avg_duration": |-
+    1.45
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.49
+- "rule_name": |-
+    PrintTupleToCall
+  "avg_duration": |-
+    1.44
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    Drop3rdPrintArg
+  "avg_duration": |-
+    1.44
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.33
+- "rule_name": |-
+    AddInputPrompt
+  "avg_duration": |-
+    1.43
+  "median_duration": |-
+    1.1
+  "self_fixed_rate": |-
+    0.65
+- "rule_name": |-
+    AnnotationToAssign
+  "avg_duration": |-
+    1.43
+  "median_duration": |-
+    1.3
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    FixFormulaDistance1Var
+  "avg_duration": |-
+    1.43
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.77
+- "rule_name": |-
+    DivToIntDiv
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.72
+- "rule_name": |-
+    LeqToGeq
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    0.92
+- "rule_name": |-
+    FixEvenOddCondition
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.85
+- "rule_name": |-
+    NormalizeGtThreshold
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.93
+- "rule_name": |-
+    OrToAnd
+  "avg_duration": |-
+    1.42
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    FixVarName
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.84
+- "rule_name": |-
+    LtToGeq
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.33
+  "self_fixed_rate": |-
+    0.92
+- "rule_name": |-
+    FixPrintString
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.28
+- "rule_name": |-
+    WarmHeetCondToGeq
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    SwapWhileBodyStmts
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    IfCondToOddCond
+  "avg_duration": |-
+    1.4
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.62
+- "rule_name": |-
+    DropPrintStmt
+  "avg_duration": |-
+    1.39
+  "median_duration": |-
+    1.14
+  "self_fixed_rate": |-
+    0.57
+- "rule_name": |-
+    MergeIfElifDropSecondBody
+  "avg_duration": |-
+    1.39
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.92
+- "rule_name": |-
+    AddIncrToWhileBody
+  "avg_duration": |-
+    1.36
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    DecrToIncr
+  "avg_duration": |-
+    1.36
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.76
+- "rule_name": |-
+    WrapInputInt
+  "avg_duration": |-
+    1.34
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.83
+- "rule_name": |-
+    RemovePrintAssign
+  "avg_duration": |-
+    1.33
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    0.69
+- "rule_name": |-
+    AddPrintPrefix
+  "avg_duration": |-
+    1.33
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.61
+- "rule_name": |-
+    AddPrintPrefixSuffixAdd
+  "avg_duration": |-
+    1.33
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    PrintEmptyToHittegolf
+  "avg_duration": |-
+    1.33
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    FixFormulaDistance2Var
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.64
+- "rule_name": |-
+    UndefinedVarToString
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.98
+- "rule_name": |-
+    NeqToEq
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    NormalizeInitToOne
+  "avg_duration": |-
+    1.3
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    NormalizeGeqThreshold
+  "avg_duration": |-
+    1.29
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    NormalizeGeq25
+  "avg_duration": |-
+    1.29
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.69
+- "rule_name": |-
+    FixFunctionName
+  "avg_duration": |-
+    1.28
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.86
+- "rule_name": |-
+    GtToLt
+  "avg_duration": |-
+    1.27
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.87
+- "rule_name": |-
+    NegLitToDecr
+  "avg_duration": |-
+    1.26
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    EqToNeq
+  "avg_duration": |-
+    1.26
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.87
+- "rule_name": |-
+    PrintAssignToInput
+  "avg_duration": |-
+    1.25
+  "median_duration": |-
+    1.25
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    AddPrintToWhileStart
+  "avg_duration": |-
+    1.25
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    IncrToDecr
+  "avg_duration": |-
+    1.24
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.83
+- "rule_name": |-
+    HoistIncrOutOfIf
+  "avg_duration": |-
+    1.23
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.78
+- "rule_name": |-
+    AddPrintPrefixMul
+  "avg_duration": |-
+    1.22
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.48
+- "rule_name": |-
+    NormalizeGeq30
+  "avg_duration": |-
+    1.22
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.71
+- "rule_name": |-
+    NormalizeLeqThreshold10
+  "avg_duration": |-
+    1.22
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.69
+- "rule_name": |-
+    MovePrintIntoWhile
+  "avg_duration": |-
+    1.21
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.88
+- "rule_name": |-
+    NormalizeInitToTen
+  "avg_duration": |-
+    1.21
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    AddDecrToWhileBody
+  "avg_duration": |-
+    1.21
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.85
+- "rule_name": |-
+    StrToInt
+  "avg_duration": |-
+    1.2
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.7
+- "rule_name": |-
+    DivToMod
+  "avg_duration": |-
+    1.19
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.98
+- "rule_name": |-
+    PrintAssignToInt
+  "avg_duration": |-
+    1.17
+  "median_duration": |-
+    1.17
+  "self_fixed_rate": |-
+    0.92
+- "rule_name": |-
+    NestedIfToElif
+  "avg_duration": |-
+    1.17
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.83
+- "rule_name": |-
+    LtToGt
+  "avg_duration": |-
+    1.16
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.9
+- "rule_name": |-
+    TwoGuardToIfElse
+  "avg_duration": |-
+    1.14
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    StringToVar
+  "avg_duration": |-
+    1.13
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    FixPrintArea
+  "avg_duration": |-
+    1.12
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.58
+- "rule_name": |-
+    GtToGeq
+  "avg_duration": |-
+    1.11
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.96
+- "rule_name": |-
+    WrapMulStr
+  "avg_duration": |-
+    1.09
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.43
+- "rule_name": |-
+    FoldPrintPrompt
+  "avg_duration": |-
+    1.08
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.59
+- "rule_name": |-
+    LtToLeq
+  "avg_duration": |-
+    1.07
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.87
+- "rule_name": |-
+    PrintXToPrint11MinusX
+  "avg_duration": |-
+    1.06
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.87
+- "rule_name": |-
+    LeqToLt
+  "avg_duration": |-
+    1.04
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.84
+- "rule_name": |-
+    PrintToInputInt
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    InputFunToIntInput
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    InputUndefToAssign
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    SplitXVars
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    MergePrintAdd
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    StrPrintToIntInput
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    IntStrToIntInput
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    MulStrToAdd
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    SplitConcatVars
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    FlattenNestedPrint
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    MulExprToPrint
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.8
+- "rule_name": |-
+    IntToStr
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.89
+- "rule_name": |-
+    DotToMul
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.5
+- "rule_name": |-
+    AddPrintPrefixSuffix
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    FlattenElseIf
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    LetterOToZero
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.8
+- "rule_name": |-
+    LeqToEq
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.0
+- "rule_name": |-
+    FixInputPrompt
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    NormalizeLtThreshold
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.75
+- "rule_name": |-
+    HoistLastToElse
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.67
+- "rule_name": |-
+    DropVarFromPrint
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.0
+- "rule_name": |-
+    VarToVarName
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    EqToGt
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.88
+- "rule_name": |-
+    StringToPrintVar
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    DropPrintFirstLiteral
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    1.0
+- "rule_name": |-
+    DropPrintLastLiteral
+  "avg_duration": |-
+    1.0
+  "median_duration": |-
+    1.0
+  "self_fixed_rate": |-
+    0.5
