@@ -1,0 +1,4 @@
+packages: .
+
+constraints: hashable < 1.4.7,
+             aeson < 2
